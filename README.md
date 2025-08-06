@@ -125,8 +125,8 @@ Content-Type: application/json
 
 ## 📌 Author
 
-Made with ♥ by **Shreyas Salian**  
-📧 [LinkedIn](https://www.linkedin.com/in/shreyas-salian)
+### Regards,
+### Shreyas Salian.
 
 ---
 
