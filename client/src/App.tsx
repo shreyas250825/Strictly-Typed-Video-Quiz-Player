@@ -10,7 +10,7 @@ import { sendResponse } from "./services/api"; // client/src/services/api.ts
 function App() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [currentQuizIndex, setCurrentQuizIndex] = useState<number | null>(null);
-  const [responses, setResponses] = useState<QuizResponse[]>([]);
+  const [_responses, setResponses] = useState<QuizResponse[]>([]);
   const [pausedAt, setPausedAt] = useState<number[]>([]);
 
   useEffect(() => {
